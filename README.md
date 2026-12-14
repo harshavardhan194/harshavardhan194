@@ -11,7 +11,6 @@ I'm a Computer Science (AI & ML) graduate passionate about building intelligent 
 - 🎓 B.E. Computer Science (AI & ML)
 - 🤖 Interested in Generative AI, Machine Learning, and Software Engineering
 - 💡 I enjoy building AI-powered applications and scalable web platforms
-- 📚 Continuously improving my Data Structures & Algorithms and System Design skills
 - 🚀 Always exploring new technologies and best engineering practices
 
 ---
